@@ -1,3 +1,12 @@
+## General Guidelines
+
+- **Respectful Communication**: Always be respectful and constructive in your interactions. Refer to the project’s Code of Conduct for guidance on maintaining a positive environment.
+- **Use Tags**: Always use the appropriate tags (`bug`, `enhancement`, `question`) to help categorize your issue and make it easier for maintainers to address.
+- **Provide Relevant Details**: Whether reporting a bug, suggesting a feature, or asking a question, include all necessary context to facilitate understanding and resolution.
+- **Collaborate**: Engage in discussions within the issue thread to refine your contribution and explore solutions collaboratively.
+
+By following these guidelines, you help ensure a productive and welcoming environment for all contributors. Thank you for supporting the project!
+
 ## Pull Request
 
   When submitting a pull request:
@@ -14,11 +23,7 @@
 
   5. **Collaborate**: Be open to feedback and willing to make changes. The maintainers or community may request updates to align your contribution with the project’s standards.
 
-## How to Communicate About the Project
-
-This guide outlines how to communicate effectively about this project using GitHub **issues**. Whether proposing new features, reporting bugs, or asking questions, all communication should be done through issues, using the appropriate tags.
-
-### Reporting Bugs
+## Reporting Bugs
 
 To report a bug:
 
@@ -30,7 +35,7 @@ To report a bug:
 
 2. **Engage with Feedback**: Be prepared to answer questions or provide additional details if requested by maintainers or community members.
 
-### Proposing New Features
+## Proposing New Features
 
 To suggest a new feature or enhancement:
 
@@ -43,7 +48,7 @@ To suggest a new feature or enhancement:
 
 3. **Be Open to Discussion**: Engage with feedback from maintainers or other contributors, as they may propose alternative solutions or request additional clarification.
 
-### Asking Questions
+## Asking Questions
 
 If you have a question about the project:
 
@@ -55,11 +60,3 @@ If you have a question about the project:
 
 4. **Be Patient**: Responses may take time, depending on the availability of maintainers and contributors.
 
-### General Guidelines
-
-- **Respectful Communication**: Always be respectful and constructive in your interactions. Refer to the project’s Code of Conduct for guidance on maintaining a positive environment.
-- **Use Tags**: Always use the appropriate tags (`bug`, `enhancement`, `question`) to help categorize your issue and make it easier for maintainers to address.
-- **Provide Relevant Details**: Whether reporting a bug, suggesting a feature, or asking a question, include all necessary context to facilitate understanding and resolution.
-- **Collaborate**: Engage in discussions within the issue thread to refine your contribution and explore solutions collaboratively.
-
-By following these guidelines, you help ensure a productive and welcoming environment for all contributors. Thank you for supporting the project!
