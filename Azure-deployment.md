@@ -9,7 +9,7 @@ For the deployment of the GPT model, we make use of Azure OpenAI Service. You ca
 
 https://portal.azure.com/#view/Microsoft_Azure_ProjectOxford/CognitiveServicesHub/~/OpenAI
 
-We used the GPT-4o Mini model for this project. A breakdown of why we chose this model can be found at [[Recommended_LLM_Model]].
+We used the GPT-4o Mini model for this project. A breakdown of why we chose this model can be found at [[Recommended LLM Model]].
 
 Once the service is set up, you can get the API key and endpoint from the Azure portal and set them as environment variables in the backend application.
 
