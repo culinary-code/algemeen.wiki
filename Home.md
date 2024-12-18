@@ -15,3 +15,17 @@ If you want to contribute to this project, please visit the [How To page](./Loca
 ## Community and Contributing
 
 We value the open source community and welcome any developers wishing to contribute to our project. If you choose to contribute, please visit the [Contributing page](./Contribution-Guidelines) to learn what steps you need to take to have your changes approved.
+
+## Roadmap
+
+For a list of features that have already been implemented, visit **[[Current features]]**
+
+### Planned features
+
+- Support languages for other than Dutch
+- Being able to edit recipes after they are created
+- Adding your own recipes to the app database
+- Adding images to the recipes to show others your creations
+- Being able to change the difficulty of a recipe based on user feedback
+- Functionality based on groups like marking attendance to a meal
+- Being able to manage what ingredients you already have and automatically using those to create new recipes
