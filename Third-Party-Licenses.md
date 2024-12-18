@@ -1,6 +1,7 @@
+# Third Party Licenses
 This project uses the following third-party software:
 
-# Backend
+## Back-end
 - Moq (BSD-3-Clause License)
   - Copyright (c) 2007, Clarius Consulting, Manas Technology Solutions, InSTEDD, and Contributors.
 - AutoMapper (MIT)
@@ -34,4 +35,23 @@ This project uses the following third-party software:
 - xunit.runner.visualstudio (Apache 2.0)
 - Microsoft.AspNetCore.Authentication.JwtBearer (MIT)
 - Swashbuckle.AspNetCore (MIT)
+
+## Front-end
+- device_preview (MIT)
+  - Copyright (c) 2021 Aloïs Deniel
+- hexcolor (BSD-3-Clause License)
+  - Copyright (c) 2019, ggriffo
+- flutter_localizations (BSD-3-Clause)
+  - Copyright <2020> <mastertipsy>
+- flutter_settings_ui (Apache 2.0)
+- flutter_appauth (BSD 3-Clause License)
+  - Copyright (c) 2019, Michael Bui
+- http (BSD 3-Clause License)
+  - Copyright 2014, the Dart project authors.
+- flutter_secure_storage (BSD 3-Clause License)
+  - Copyright 2017 German Saprykin
+- flutter_dotenv (MIT)
+  - Copyright (c) 2018 java-james
+- cupertino_icons (MIT)
+  - Copyright (c) 2016 Vladimir Kharlampidi
 
