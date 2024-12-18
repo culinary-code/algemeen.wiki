@@ -54,4 +54,32 @@ This project uses the following third-party software:
   - Copyright (c) 2018 java-james
 - cupertino_icons (MIT)
   - Copyright (c) 2016 Vladimir Kharlampidi
-
+- input_quantity (MIT)
+  - Copyright (c) 2022 Matatias Situmorang (Petra)
+- input_dialog (MIT-0)
+  - Copyright 2023 Alexey Inkin
+- flutter_settings_screens (MIT)
+  - Copyright (c) 2019 Harshvardhan Joshi
+- multi_dropdown (GPL-3.0) 
+- dropdown_textfield (MIT)
+  - Copyright (c) 2020 Sharathraj A
+- collection (BSD 3-Clause License)
+  - Copyright 2015, the Dart project authors. 
+- intl (BSD-3-Clause License)
+  - Copyright 2013, the Dart project authors.
+- provider (MIT)
+  - Copyright (c) 2019 Remi Rousselet
+- expandable_text (MIT)
+  - Copyright (c) 2020 Florian Weinaug
+- cached_network_image (MIT)
+  - Copyright (c) 2018 Rene Floor
+- uni_links (BSD-2-Clause License)
+  - Copyright 2018 Evo Stamatov. All rights reserved.
+- shared_preferences (BSD 3-Clause License)
+  - Copyright 2013 The Flutter Authors. All rights reserved.
+- share_plus (BSD 3-Clause License)
+  - Copyright 2017, the Flutter project authors. All rights reserved.
+- url_launcher (BSD 3-Clause License)
+  - Copyright 2013 The Flutter Authors. All rights reserved.
+- flutter_lints (BSD 3-Clause License)
+  - Copyright 2013 The Flutter Authors. All rights reserved.
