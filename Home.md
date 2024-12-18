@@ -1,6 +1,6 @@
 # Culinary Code Wiki
 
-Welcome to the wiki for the Culinary Code project. This wiki outlines the required steps to take if you want to host or develop the project locally.
+Welcome to the wiki for the Culinary Code project. This wiki outlines the required steps to take if you want to host or develop or contribute to the project.
 
 ## About the project
 
