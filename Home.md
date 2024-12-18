@@ -24,6 +24,8 @@ For a list of features that have already been implemented, visit **[[Current fea
 
 ### Planned features
 
+**Short term**
+
 - Support for languages other than Dutch, focusing on English first
 - Being able to edit recipes after they are created
 - Adding your own recipes to the app database
@@ -31,3 +33,8 @@ For a list of features that have already been implemented, visit **[[Current fea
 - Being able to change the difficulty of a recipe based on user feedback
 - Functionality based on groups like marking attendance to a meal
 - Being able to manage what ingredients you already have and automatically using those to create new recipes
+
+**Long term**
+
+- Calorie calculator on recipe's ingredients
+- Detecting ingredients out of a photo of available ingredients
