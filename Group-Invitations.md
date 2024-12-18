@@ -1,5 +1,6 @@
 For this project we initially implemented invitations by mail. The backend includes related code, such as the EmailService, which utilizes SMTP for sending emails. Below is a step-by-step guide to set up this functionality:
 
+**Setup SMTP**
 1. Start by creating a new Gmail.
 2. Go to: Manage Account → Security → Enable 2-step verification
 3. Go to: Settings → All settings → Forwarding and POP/IMAP → Enable IMAP
