@@ -24,7 +24,7 @@ For a list of features that have already been implemented, visit **[[Current fea
 
 ### Planned features
 
-- Support languages for other than Dutch
+- Support for languages other than Dutch, focusing on English first
 - Being able to edit recipes after they are created
 - Adding your own recipes to the app database
 - Adding images to the recipes to show others your creations
