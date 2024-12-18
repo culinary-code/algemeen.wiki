@@ -1,1 +1,0 @@
-Welcome wiki page for the Culinary Code!
