@@ -5,10 +5,10 @@ For this project we initially implemented invitations by mail. The backend inclu
 3. Go to: Settings → All settings → Forwarding and POP/IMAP → Enable IMAP
 ![enableIMAP](https://github.com/user-attachments/assets/daf8b433-0df5-444c-acc5-b5fb1395b3e9)
 4. Search “App-passwords”
-// TODO: insert image
+![appPassword](https://github.com/user-attachments/assets/e81b6061-9044-4fd6-a42c-bc70929b6c34)
 5. Copy your generated app-password
 6. Now you can use this email and app password for your smtp mail-server
-// TODO: insert image
+![appPassword2](https://github.com/user-attachments/assets/47641b66-ca17-46e2-8037-fb23aa0a44e7)
 
 After completing the invitation logic, we discovered that Azure blocks SMTP. This restriction is in place to prevent abuse, such as spam emails. While this was initially frustrating, we had to find an alternative solution. We decided to implement link-sharing instead.
 
@@ -18,9 +18,9 @@ To achieve this, we utilized the Flutter package 'share_plus'. This allowed us t
 
 - Managing Deep Links to Redirect Users to the App:
     - For Android: Add the following to your AndroidManifest.xml to link to your app.
-// TODO: insert image
+![deeplinkAndroid](https://github.com/user-attachments/assets/91785854-f9b9-44ed-85e4-78848767f0cf)
     - For iOS: Add the corresponding configuration to your Runner/Info.plist.
-// TODO: insert image
+![deeplinkIOS](https://github.com/user-attachments/assets/e854aa12-505a-4d79-a967-f345e44591f6)
 - When logged in, the user is immediately redirected to the invitation screen. If the user is not logged in, it is important to store the invitation token so it remains accessible after logging in.
 
 - To store this token, we used SharedPreferences, which provides an easy way to store data temporarily without requiring encryption. Once the invitation is accepted, the token is deleted from SharedPreferences to prevent unnecessary data retention.
