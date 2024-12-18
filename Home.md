@@ -10,7 +10,9 @@ Culinary Code is a recipe management app based on AI. Users can utilize advanced
 
 This application is designed to be hosted locally if desired, if you want to do this, please visit the [Deployment page](./Local-deployment).
 
-If you want to contribute to this project, please visit the [Local development page](./Local-development), also please visit the [Contributing page](./Contribution-Guidelines) to learn how to contribute to our codebase.
+If you want to contribute to this project, please visit the [Local development page](./Local-development). 
+
+Also visit the [Contributing page](./Contribution-Guidelines) to learn how to contribute to our codebase.
 
 ## Community and Contributing
 
