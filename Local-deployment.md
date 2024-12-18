@@ -16,7 +16,7 @@ If you want to host your own instance of the application on your own local syste
 4. Setting up a reverse proxy NGINX implementation to link requests to the right service.
 
 ### What is Not Included in This Version:
-- Using blob storage for images, see **[[Blob Storage]]**.
+- Using blob storage for images, see **[Blob Storage](https://github.com/culinary-code/algemeen/wiki/Azure-deployment#blob-storage)**.
 
 ---
 
