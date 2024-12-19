@@ -1,3 +1,5 @@
+# Group Invitations
+
 For this project we initially implemented invitations by mail. The backend includes related code, such as the EmailService, which utilizes SMTP for sending emails. Below is a step-by-step guide to set up this functionality:
 
 **Setup SMTP**
