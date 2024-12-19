@@ -31,6 +31,7 @@ public EmailService(IOptions<EmailServiceOptions> options)
     }
 ```
 
+
 After completing the invitation logic, we discovered that Azure blocks SMTP. This restriction is in place to prevent abuse, such as spam emails. While this was initially frustrating, we had to find an alternative solution. We decided to implement link-sharing instead.
 
 To achieve this, we utilized the Flutter package 'share_plus'. This allowed us to replace the link that was previously embedded in an email button with a shareable link. The link can now be directly shared via other applications or copied to the clipboard.
