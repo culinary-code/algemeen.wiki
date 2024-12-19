@@ -1,3 +1,5 @@
+# Contribution Guidelines
+
 ## General Guidelines
 
 - **Respectful Communication**: Always be respectful and constructive in your interactions. Refer to the project’s Code of Conduct for guidance on maintaining a positive environment.
