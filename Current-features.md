@@ -1,3 +1,5 @@
+# Current features
+
 The application currently has the following features:
 
 - Logging into a Keycloak account
