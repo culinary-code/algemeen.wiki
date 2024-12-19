@@ -4,7 +4,9 @@ Welcome to the wiki for the Culinary Code project. This wiki outlines the requir
 
 ## About the project
 
-Culinary Code is a recipe management app based on AI. Users can utilize advanced search options to find the recipe that is right for them. If they can't find a recipe that meets their requirements, they can ask AI to generate one for them to their exact specifications. They can add recipes they want to prepare to a weekly meal planner. A grocery list will automatically be generated for the recipes in the meal planner. Users can specify their dietary preferences, such as dietary restrictions, for example lactose intolerance, gluten-free, etc... and the AI recipe generator will take this into account. Users can also create and join groups, which share a meal planner and grocery list, this is especially useful if multiple people within one household make use of the app.
+Culinary Code is an AI-powered recipe management app that helps users find and create recipes tailored to their needs. With advanced search options, users can easily discover recipes that suit their preferences. If a suitable recipe isn't available, the AI can generate a custom recipe based on their exact specifications. Users can add selected recipes to a weekly meal planner, which automatically generates a grocery list for all planned meals.
+
+The app allows users to set dietary preferences, including restrictions like lactose intolerance or gluten-free requirements, and the AI will adjust recipe suggestions accordingly. Additionally, users can create or join groups that share a meal planner and grocery list—ideal for households where multiple people use the app.
 
 ## Getting started
 
