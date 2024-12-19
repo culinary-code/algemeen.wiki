@@ -6,9 +6,13 @@ For this project we initially implemented invitations by mail. The backend inclu
 1. Start by creating a new Gmail.
 2. Go to: Manage Account → Security → Enable 2-step verification
 3. Go to: Settings → All settings → Forwarding and POP/IMAP → Enable IMAP
+
 ![enableIMAP](https://github.com/user-attachments/assets/daf8b433-0df5-444c-acc5-b5fb1395b3e9)
+
 4. Search “App-passwords”
+
 ![appPassword](https://github.com/user-attachments/assets/e81b6061-9044-4fd6-a42c-bc70929b6c34)
+
 5. Copy your generated app-password
 6. Now you can use this email and app password for your smtp mail-server
 ![appPassword2](https://github.com/user-attachments/assets/47641b66-ca17-46e2-8037-fb23aa0a44e7)
