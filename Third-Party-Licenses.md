@@ -1,6 +1,6 @@
 This project uses the following third-party software:
 
-# Back-end
+## Back-end
 - Moq (BSD-3-Clause License)
   - Copyright (c) 2007, Clarius Consulting, Manas Technology Solutions, InSTEDD, and Contributors.
 - AutoMapper (MIT)
@@ -35,7 +35,7 @@ This project uses the following third-party software:
 - Microsoft.AspNetCore.Authentication.JwtBearer (MIT)
 - Swashbuckle.AspNetCore (MIT)
 
-# Front-end
+## Front-end
 - device_preview (MIT)
   - Copyright (c) 2021 Aloïs Deniel
 - hexcolor (BSD-3-Clause License)
