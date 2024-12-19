@@ -10,6 +10,15 @@ For this project we initially implemented invitations by mail. The backend inclu
 5. Copy your generated app-password
 6. Now you can use this email and app password for your smtp mail-server
 ![appPassword2](https://github.com/user-attachments/assets/47641b66-ca17-46e2-8037-fb23aa0a44e7)
+```nginx
+public EmailService(IOptions<EmailServiceOptions> options)
+    {
+        var emailServiceOptions = options.Value;
+        _smtpClient = emailServiceOptions.SmtpClient;
+        _smtpUsername = emailServiceOptions.SmtpUserName;
+        _smtpPassword = emailServiceOptions.SmtpPassword;
+    }
+```
 
 After completing the invitation logic, we discovered that Azure blocks SMTP. This restriction is in place to prevent abuse, such as spam emails. While this was initially frustrating, we had to find an alternative solution. We decided to implement link-sharing instead.
 
