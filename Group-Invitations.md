@@ -27,9 +27,9 @@ To achieve this, we utilized the Flutter package 'share_plus'. This allowed us t
                 <category android:name="android.intent.category.BROWSABLE"/>
                 <!-- Handle accept-invitation links -->
                 <data android:scheme="https" android:host="culinarycode.com" android:pathPrefix="/accept-invitation"/>
-            </intent-filter>
-```
-     For iOS: Add the corresponding configuration to your Runner/Info.plist.
+            </intent-filter>```
+
+     - For iOS: Add the corresponding configuration to your Runner/Info.plist.
 ```nginx
 <key>CFBundleURLTypes</key>
     <array>
