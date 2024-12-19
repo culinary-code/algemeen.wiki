@@ -13,10 +13,10 @@ For this project we initially implemented invitations by mail. The backend inclu
 ```nginx
 public EmailService(IOptions<EmailServiceOptions> options)
     {
-        var emailServiceOptions = options.Value;
-        _smtpClient = emailServiceOptions.SmtpClient;
-        _smtpUsername = emailServiceOptions.SmtpUserName;
-        _smtpPassword = emailServiceOptions.SmtpPassword;
+        var emailServiceOptions = options.Value; 
+        _smtpClient = emailServiceOptions.SmtpClient; // smtp.gmail.com
+        _smtpUsername = emailServiceOptions.SmtpUserName; // <your-email>
+        _smtpPassword = emailServiceOptions.SmtpPassword; // <your-app-password>
     }
 ```
 
