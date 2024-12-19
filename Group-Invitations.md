@@ -14,6 +14,7 @@ For this project we initially implemented invitations by mail. The backend inclu
 ![appPassword](https://github.com/user-attachments/assets/e81b6061-9044-4fd6-a42c-bc70929b6c34)
 
 5. Insert a name for your password
+
 ![appPassword2](https://github.com/user-attachments/assets/47641b66-ca17-46e2-8037-fb23aa0a44e7)
 
 6. Copy your generated app-password
