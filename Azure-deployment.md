@@ -36,7 +36,7 @@ Configure the specifications based on your development or production needs.
 
 Create a new user role on the database with restricted permissions to use from the backend application.
 
-- ## Keycloak
+## Keycloak
 When you set up Keycloak, you can export the currently configured realm into a json file, check out the documentation around exporting here: [Importing and Exporting Realms](https://www.keycloak.org/server/importExport)
 
 Then you can make a Dockerfile where you pull in the base Keycloak image and add your own ENTRYPOINT command where you set up import realm.
