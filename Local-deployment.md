@@ -22,7 +22,7 @@ If you want to host your own instance of the application on your own local syste
 
 ## Using the Provided Docker Compose File
 
-The provided Compose file relies on images publicly available on Docker Hub. This means that if you want to use this method for images other than the latest version, you have to change the links at `image` for both `idp_keycloak` and `backend`.
+The provided [Compose file](../../../infrastructure-as-code/tree/main/VM-deployment/) relies on images publicly available on Docker Hub. This means that if you want to use this method for images other than the latest version, you have to change the links at `image` for both `idp_keycloak` and `backend`.
 
 ### Inside the Docker Network
 There are four different containers:
