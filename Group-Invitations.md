@@ -5,6 +5,16 @@ For this project we initially implemented invitations by mail. The backend inclu
 2. Go to: Manage Account → Security → Enable 2-step verification
 3. Go to: Settings → All settings → Forwarding and POP/IMAP → Enable IMAP
 ![enableIMAP](https://github.com/user-attachments/assets/daf8b433-0df5-444c-acc5-b5fb1395b3e9)
+```nginx
+ <!-- Deep Linking Intent Filter -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <!-- Handle accept-invitation links -->
+                <data android:scheme="https" android:host="culinarycode.com" android:pathPrefix="/accept-invitation"/>
+            </intent-filter>
+```
 4. Search “App-passwords”
 ![appPassword](https://github.com/user-attachments/assets/e81b6061-9044-4fd6-a42c-bc70929b6c34)
 5. Copy your generated app-password
@@ -20,6 +30,7 @@ To achieve this, we utilized the Flutter package 'share_plus'. This allowed us t
 - Managing Deep Links to Redirect Users to the App:
     - For Android: Add the following to your AndroidManifest.xml to link to your app.
 ![deeplinkAndroid](https://github.com/user-attachments/assets/91785854-f9b9-44ed-85e4-78848767f0cf)
+
     - For iOS: Add the corresponding configuration to your Runner/Info.plist.
 ![deeplinkIOS](https://github.com/user-attachments/assets/e854aa12-505a-4d79-a967-f345e44591f6)
 - When logged in, the user is immediately redirected to the invitation screen. If the user is not logged in, it is important to store the invitation token so it remains accessible after logging in.
