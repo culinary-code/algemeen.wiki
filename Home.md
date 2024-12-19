@@ -24,6 +24,8 @@ We value the open source community and welcome any developers wishing to contrib
 
 For a list of features that have already been implemented, visit **[[Current features]]**
 
+For a list of known bugs, visit **[[Known Bugs]]**
+
 ### Planned features
 
 Features are listed in the order of priority.
