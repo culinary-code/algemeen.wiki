@@ -15,7 +15,9 @@ For this project we initially implemented invitations by mail. The backend inclu
 
 5. Copy your generated app-password
 6. Now you can use this email and app password for your smtp mail-server
+
 ![appPassword2](https://github.com/user-attachments/assets/47641b66-ca17-46e2-8037-fb23aa0a44e7)
+
 ```nginx
 public EmailService(IOptions<EmailServiceOptions> options)
     {
