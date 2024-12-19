@@ -38,3 +38,4 @@ For a list of features that have already been implemented, visit **[[Current fea
 
 - Calorie calculator on recipe's ingredients
 - Detecting ingredients out of a photo of available ingredients
+- Add a shopping mode to the grocery list, allowing users to check off items as they shop and delete all checked items with a single button at the end of their session
