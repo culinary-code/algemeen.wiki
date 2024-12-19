@@ -1,6 +1,6 @@
 # Environment variables
 
-- ## Frontend
+## Frontend
   All environment variables should be put in the .env file. See the .env.template for a quick copy paste of the required structure.
   - KEYCLOAK_BASE_URL: Start of the Keycloak url appended before any calls made to Keycloak. Example for local development: "http://localhost:8180"
   - KEYCLOAK_CLIENT_ID: Name of your Keycloak client. Example: "flutter-app"
@@ -8,7 +8,7 @@
   - BACKEND_BASE_URL: Start of the backend url appended before any calls made to the backend api endpoints. Example for local development: "https://localhost:7098"
   - DEVELOPMENT_MODE: A boolean "true" or "false" as strings which will switch the frontend to less safer http calls instead of https with simplified login steps to make development for the app way easier. DO NOT LEAVE THIS ON "false" IN DEPLOYMENT!
   
-- ## Backend
+## Backend
   All environment variables should be set in the run configuration. In Rider this can be done through Run > Edit configurations > + (for a new configuration) > Select .NET Project > inside the "Environment variables" all of these should be set.
 
   We have provided a text file with default values that can be changed but be aware that Rider puts '\' before special characters when importing these which should be removed.
