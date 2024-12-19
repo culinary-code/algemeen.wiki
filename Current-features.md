@@ -4,7 +4,7 @@ The application currently has the following features:
 
 - Logging into a Keycloak account
 - Registering a new Keycloak account
-- Browsing recipes based on recipe names and other filters like: cooktime, difficulty, ingredients
+- Browsing recipes based on recipe names and other filters like: cookingtime, difficulty, ingredients
 - Viewing recipes in detail
 - Adding reviews to recipes
 - Creating new recipes based on a ChatGPT prompt: supported identifiers include recipe name, ingredients, cooking time, difficulty, preferences
