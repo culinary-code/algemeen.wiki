@@ -24,6 +24,8 @@ For a list of features that have already been implemented, visit **[[Current fea
 
 ### Planned features
 
+Features are listed in the order of priority.
+
 **Short term**
 
 - Support for languages other than Dutch, focusing on English first
